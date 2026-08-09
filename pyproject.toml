@@ -1,0 +1,23 @@
+[project]
+name = "srgan-study"
+version = "0.1.0"
+description = "Estudo de super-resolução usando GANs"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "geopandas>=1.1.4",
+    "ipykernel>=7.3.0",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "kagglehub>=1.0.2",
+    "matplotlib>=3.11.1",
+    "nbconvert>=7.17.1",
+    "numpy>=2.5.1",
+    "pandas>=3.0.5",
+    "pillow>=12.3.0",
+    "scipy>=1.18.0",
+    "torch>=2.13.0",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.28.0",
+    "tqdm>=4.70.0",
+]
